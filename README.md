@@ -135,7 +135,7 @@ Automated CNN inspection enables timely detection before a preventive maintenanc
 
 ## Author
 
-**Sobanen Dhileban** — Bachelor of Engineering (Civil) Honours, UTS (2024–2027)  
+**Sobanen Dhileban** — Bachelor of Engineering (Civil) Honours, UTS (2025–2029)  
 [linkedin.com/in/sobanen-dhileban](https://linkedin.com/in/sobanen-dhileban) · [github.com/sobanen-create](https://github.com/sobanen-create)
 
 ## License
